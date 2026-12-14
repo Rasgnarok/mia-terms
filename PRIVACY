@@ -1,0 +1,141 @@
+# Mia Privacy Policy
+
+**Last Updated: December 14, 2026**
+
+Mia is a Discord management and moderation bot used within an online gaming community. This Privacy Policy explains what information Mia accesses, processes, and retains in order to provide its moderation, ticketing, organizational, and Minecraft integration features.
+
+## 1. Information Mia Processes
+
+Mia only accesses and processes Discord information necessary to provide its server-management functions.
+
+Depending on the feature being used, this may include:
+
+- Discord user IDs;
+- usernames and display names;
+- Discord server, channel, and role information;
+- messages and information submitted through Mia's ticketing system;
+- messages transmitted through the Discord–Minecraft chat bridge; and
+- information related to moderation actions, such as warnings, mutes, bans, responsible staff members, and affected users.
+
+Mia does not use Discord information for advertising, marketing, behavioural profiling, analytics, or the sale of user data.
+
+## 2. How Information Is Used
+
+Information processed by Mia is used only to provide its management and moderation functions, including:
+
+- creating and managing support tickets;
+- assisting authorized staff with moderation;
+- maintaining moderation logs;
+- creating and publishing Discord embeds;
+- supporting server organization and administration;
+- selecting appropriate automated ticket responses based on predefined keywords; and
+- transmitting designated messages between Discord and the associated Minecraft server.
+
+Mia does not use user information for purposes unrelated to operating and moderating the community.
+
+## 3. Access to Mia
+
+Mia's management and moderation features are restricted to authorized Discord staff, including moderation helpers, moderators, and administrators.
+
+Access to Mia's backend systems and configuration is restricted to the Discord server owner and Mia's developer.
+
+Regular community members do not have access to Mia's backend or administrative functions.
+
+## 4. Ticket Records
+
+When a support ticket is closed, Mia may generate an HTML-formatted transcript of the ticket.
+
+The transcript is posted as a downloadable file attachment in a private Discord logging channel accessible only to authorized administrators.
+
+Ticket transcripts may contain:
+
+- participating Discord users;
+- usernames or display names;
+- message content;
+- timestamps; and
+- other information voluntarily submitted during the support conversation.
+
+These records are retained for support, moderation, administrative, and accountability purposes.
+
+Mia does not publish ticket transcripts publicly or host them on a publicly accessible website.
+
+## 5. Moderation Records
+
+Mia maintains basic moderation history for administrative purposes.
+
+These records may include:
+
+- the affected Discord user;
+- the moderation action taken;
+- the reason for the action;
+- the responsible staff member; and
+- the date or time of the action.
+
+Moderation records are used only for community administration, enforcement of server rules, and review of previous moderation actions.
+
+## 6. Minecraft–Discord Chat Bridge
+
+Mia provides a bridge between designated Discord channels and the associated Minecraft server.
+
+Messages sent through the bridge are processed only for the purpose of transmitting them between Discord and Minecraft.
+
+Mia does not maintain a separate archive or database of bridge messages.
+
+When a bridged message is published in a Discord channel, it remains an ordinary Discord message subject to Discord's normal platform functionality and the community's channel settings.
+
+## 7. Data Retention
+
+Mia retains information only where necessary for its moderation, support, and administrative functions.
+
+Closed ticket transcripts may be retained as HTML file attachments within a private administrator-only Discord channel.
+
+Basic moderation history may also be retained to provide staff with an accurate record of previous moderation actions.
+
+Messages processed through the Minecraft–Discord chat bridge are not separately archived or stored by Mia.
+
+Records may be removed when they are no longer reasonably necessary for the purpose for which they were retained.
+
+## 8. Data Sharing
+
+Mia does not sell user information.
+
+Information processed by Mia is not intentionally disclosed outside the community except where:
+
+- necessary to provide a requested feature;
+- necessary for the technical operation or hosting of Mia;
+- required by law; or
+- required by Discord's applicable platform policies.
+
+Ticket transcripts and moderation records may be accessible to authorized administrators where necessary to perform their responsibilities.
+
+## 9. Automated Ticket Responses and AI
+
+Mia does not use message content or other Discord user data to train, fine-tune, or improve machine learning or artificial intelligence models.
+
+Within support tickets, Mia may scan message content for predefined keywords in order to select and send an appropriate automated response.
+
+This is a rules-based automation system and does not involve machine learning or AI training.
+
+## 10. Data Requests and Deletion
+
+Users may contact the Discord server administration regarding information retained by Mia that is associated with their Discord account.
+
+Requests for access to or deletion of retained information may be submitted through the community's support or ticket system.
+
+Requests will be reviewed individually. Certain moderation or administrative records may need to be retained where there is a legitimate reason to preserve them.
+
+## 11. Security
+
+Reasonable measures are used to restrict access to Mia and the information it processes.
+
+Backend access is restricted to the Discord server owner and Mia's developer. Administrative functionality within Discord is controlled through staff permissions, and ticket transcripts are retained only in private administrator channels.
+
+## 12. Changes to This Policy
+
+This Privacy Policy may be updated if Mia's functionality or data-processing practices change.
+
+The current version will remain publicly available, and the **Last Updated** date will be revised when material changes are made.
+
+## 13. Contact
+
+Questions about this Privacy Policy, Mia's use of Discord information, or requests concerning retained information may be submitted through the Discord server's support or ticket system.
